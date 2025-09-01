@@ -1,0 +1,46 @@
+/* Theme */
+:root{
+  --bg:#000; --fg:#fff; --panel:#111; --muted:#aaa; --line:#333; --accent:#fff;
+}
+*{box-sizing:border-box}
+body{margin:0; font-family:system-ui, Arial, sans-serif; background:var(--bg); color:var(--fg)}
+header{background:#000; padding:12px 16px; text-align:center; border-bottom:1px solid var(--line)}
+main{padding:18px; padding-bottom:84px;} /* space for bottom nav */
+h2{margin:0 0 12px 0; padding-bottom:6px; border-bottom:1px solid var(--line); font-size:20px}
+h3{margin:18px 0 8px 0; font-size:16px; color:#ddd}
+.panel{background:var(--panel); border:1px solid var(--line); border-radius:8px; padding:12px; margin:10px 0}
+label{display:block; margin-top:10px; font-weight:600}
+input, select, textarea{width:100%; margin-top:6px; padding:10px; border:1px solid var(--line); border-radius:6px; background:#0c0c0c; color:#fff}
+textarea{min-height:80px; resize:vertical}
+.btn{display:inline-block; padding:10px 14px; border:1px solid var(--line); border-radius:6px; background:#1b1b1b; color:#fff; cursor:pointer; margin-top:10px}
+.btn.primary{background:#fff; color:#000; border-color:#fff}
+.btn.ghost{background:#0c0c0c}
+.btn.small{padding:6px 10px; font-size:13px}
+.row{display:flex; gap:10px; flex-wrap:wrap;}
+.row > *{flex:1}
+.entry-card{background:#0d0d0d; border:1px solid var(--line); border-radius:8px; padding:12px; margin:10px 0; position:relative;}
+.entry-actions{margin-top:8px}
+.pill{display:inline-block; border:1px solid var(--line); border-radius:999px; padding:3px 8px; margin:2px; font-size:12px; color:#ddd}
+.muted{color:#aaa}
+.right{float:right}
+
+/* Sections */
+section{display:none;}
+section.active{display:block}
+
+/* Bottom mobile-friendly nav */
+.bottom-nav{
+  position:fixed; bottom:0; left:0; right:0;
+  display:flex; gap:0; overflow-x:auto; white-space:nowrap;
+  background:#111; border-top:1px solid var(--line); z-index:10;
+}
+.bottom-nav button{
+  flex:1 0 auto; min-width:100px;
+  background:#111; color:#fff; padding:12px 10px; border:none; border-right:1px solid var(--line);
+  cursor:pointer; font-weight:600; transition:0.2s; font-size:14px;
+}
+.bottom-nav button:last-child{border-right:none}
+.bottom-nav button:active{background:#1a1a1a}
+
+/* Utility */
+.badge{position:absolute; top:8px; right:10px; font-size:11px; color:#999;}
